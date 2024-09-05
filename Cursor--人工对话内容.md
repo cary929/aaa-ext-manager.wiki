@@ -1,4 +1,4 @@
-`每个对话用空行分隔, 多行连接的通常为错误代码`
+## 每个对话用空行分隔, 多行连接的通常为错误代码
 
 
 在项目根目录下创建一个chrome插件的项目, 项目名称为aaa_ext_manager
@@ -26,29 +26,29 @@
 错误:  Could not find plugin element with id:
 
 
-错误提示:  Could not find plugin element with id:
+`错误提示:  Could not find plugin element with id:
 上下文
 popup.html
 堆叠追踪
-popup.js:178 (匿名函数)
+popup.js:178 (匿名函数)`
 
 
-日志提示:  Not a JSON data, might be a group drag
-popup.js:195 Reordering groups
+`日志提示:  Not a JSON data, might be a group drag
+popup.js:195 Reordering groups`
 
 
 
-错误提示:   popup.js:176 Error parsing drag data: SyntaxError: Unexpected end of JSON input
+`错误提示:   popup.js:176 Error parsing drag data: SyntaxError: Unexpected end of JSON input
     at JSON.parse (<anonymous>)
     at HTMLDocument.<anonymous> (popup.js:173:25)
-popup.js:207 Unknown drag type or invalid drop target
+popup.js:207 Unknown drag type or invalid drop target`
 
 
 
 目前需要解决的问题是: 保存分组记录
 
 
-出现错误: Global error: Uncaught TypeError: Cannot read properties of undefined (reading 'sync') at chrome-extension://mglfnhfkomgnifpochfhhlelelngglep/popup.js : 253 : 18
+`出现错误: Global error: Uncaught TypeError: Cannot read properties of undefined (reading 'sync') at chrome-extension://mglfnhfkomgnifpochfhhlelelngglep/popup.js : 253 : 18
 window.onerror @ popup.js:279
 popup.js:280 Error object: TypeError: Cannot read properties of undefined (reading 'sync')
     at saveGroups (popup.js:253:18)
@@ -56,7 +56,7 @@ popup.js:280 Error object: TypeError: Cannot read properties of undefined (readi
 window.onerror @ popup.js:280
 popup.js:253 Uncaught TypeError: Cannot read properties of undefined (reading 'sync')
     at saveGroups (popup.js:253:18)
-    at HTMLButtonElement.createGroup (popup.js:117:3)
+    at HTMLButtonElement.createGroup (popup.js:117:3)`
 
 
 打开插件没有显示之前保存的分组信息
@@ -84,19 +84,19 @@ popup.js:253 Uncaught TypeError: Cannot read properties of undefined (reading 's
 所有插件的图标采用平铺的方式,使界面更加紧凑
 
 
-插件报错:  Could not find #add-group button
+`插件报错:  Could not find #add-group button
 上下文
 popup.html
 堆叠追踪
-popup.js:39 (匿名函数)
+popup.js:39 (匿名函数)`
 
 
 
-错误:  Uncaught SyntaxError: Identifier 'createGroupButton' has already been declared
+`错误:  Uncaught SyntaxError: Identifier 'createGroupButton' has already been declared
 上下文
 popup.html
 堆叠追踪
-popup.js:54 (匿名函数)
+popup.js:54 (匿名函数)`
 
 
 
