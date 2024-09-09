@@ -144,9 +144,9 @@ popup.js:35 (匿名函数)`
 
 `
 For the code present, we get this error:
-```
+'''
 JSON 中不允许有注释。
-```
+'''
 How can I resolve this? If you propose a fix, please make it concise.
 `
 
