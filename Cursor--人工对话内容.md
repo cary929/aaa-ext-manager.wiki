@@ -128,3 +128,33 @@ popup.js:54 (匿名函数)`
 
 页面切换过程中,  会出现最后一个分组数据丢失
 
+帮我配置多语言,目前是简体中文和英文,默认为简体中文
+
+请将 manifest.json 文件改为 manifest 3的版本 
+
+多语言出现错误: Uncaught ReferenceError: debounce is not defined
+
+`错误:  Error handling response: ReferenceError: debugLog is not defined
+上下文
+popup.html
+堆叠追踪
+popup.js:342 (loadGroups)
+popup.js:35 (匿名函数)`
+
+
+`
+For the code present, we get this error:
+```
+JSON 中不允许有注释。
+```
+How can I resolve this? If you propose a fix, please make it concise.
+`
+
+一部分简体中文 内容显示不完全
+
+页面中 插件名称 没有显示中文, 请完整的检查所有文字部分
+
+将分组中的展开和折叠 部分转换成文字按钮, 按钮文字使用:展开或折叠
+
+我修改了一部分文字, 页面不能完全显示,请检查
+
