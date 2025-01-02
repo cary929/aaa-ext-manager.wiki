@@ -158,4 +158,6 @@ How can I resolve this? If you propose a fix, please make it concise.
 
 我修改了一部分文字, 页面不能完全显示,请检查
 
+需要记录并保存分组的折叠状态, 这样的话, 在下次进入页面的时候,显示最后一次的折叠或展开状态
+
 ## 对话结束
