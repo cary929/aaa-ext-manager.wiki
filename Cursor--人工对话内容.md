@@ -160,4 +160,6 @@ How can I resolve this? If you propose a fix, please make it concise.
 
 需要记录并保存分组的折叠状态, 这样的话, 在下次进入页面的时候,显示最后一次的折叠或展开状态
 
+将分组中的"一键启用" 文字更改为"批量启动", 并增加"批量关闭"的按钮和功能
+
 ## 对话结束
